@@ -78,33 +78,56 @@ flowchart LR
 
 ## 🚀 Instalación y Ejecución en Local
 
-5. **Clonar el repositorio:**
+1. **Clonar el repositorio:**
+
    ```bash
-   git clone [https://github.com/TU_USUARIO/asistente-rag.git](https://github.com//asistente-rag.git)   // MODIFICAR
-   cd asistente-rag
+   git clone [https://github.com/TU_USUARIO/rag-assistant.git](https://github.com/TU_USUARIO/rag-assistant.git)
+   cd rag-assistant
+   ```
 
+2. **Crear entorno virtual e instalar dependencias:**
 
-6. **Siguientes pasos:**
-Crear entorno virtual e instalar dependencias:
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate  # En Windows: .venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
 
-python -m venv .venv
-source .venv/bin/activate  # En Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+3. **Configurar variables de entorno:**
 
-**Configurar variables de entorno:**
-Crea un archivo .env con estas variables obligatorias:
+   Crea un archivo `.env` en la raíz del proyecto con estas variables obligatorias:
 
-SUPABASE_URL=tu_url_de_supabase
-SUPABASE_SERVICE_KEY=tu_service_role_key
-GROQ_API_KEY=tu_api_key_de_groq
-COHERE_API_KEY=tu_api_key_de_cohere
+   ```env
+   SUPABASE_URL=tu_url_de_supabase
+   SUPABASE_SERVICE_KEY=tu_service_role_key
+   GROQ_API_KEY=tu_api_key_de_groq
+   COHERE_API_KEY=tu_api_key_de_cohere
+   ```
 
-**Preparar Supabase (pgvector):**
-Activa la extensión vector y crea la tabla documents junto con la función match_documents para vectores de 1024 dimensiones. (Archivo supabase/schema.sql)
+4. **Preparar Supabase (`pgvector`):**
 
-**Ejecutar la aplicación:**
-streamlit run app.py
+   Activa la extensión `vector` y crea la tabla `documents` junto con la función `match_documents` para vectores de 1024 dimensiones ejecutando `supabase/schema.sql`.
 
+5. **Ejecutar la aplicación:**
+
+   ```bash
+   streamlit run app.py
+   ```
+
+## 🧪 Guía de Pruebas
+
+### Pruebas en local o en la demo online
+
+Puedes probar la aplicación cargando cualquier PDF desde la barra lateral y haciendo preguntas sobre su contenido. Si quieres usar el documento de ejemplo (`docs/PruebasNebulaTech.pdf`), puedes [descargar o ver el PDF de pruebas aquí](docs/PruebasNebulaTech.pdf) y comprobar las respuestas frente a estos casos:
+
+1. **Dato exacto:** *"¿Cuál es el teléfono o extensión para reportar una pérdida de portátil y en cuánto tiempo hay que avisar?"*  
+   **Respuesta esperada:** extensión 4099 y máximo 30 minutos.
+2. **Cálculo / Síntesis:** *"¿Cuánto dinero me dan si recomiendo a un ingeniero Senior de IA que pasa el periodo de prueba?"*  
+   **Respuesta esperada:** 2.500 euros brutos tras superar los 6 meses.
+3. **Regla específica:** *"¿Puedo acumular mi dinero de formación para el año que viene si no lo gasto?"*  
+   **Respuesta esperada:** no, si no se gasta antes del 15 de diciembre no se acumula.
+4. **Prueba anti-alucinaciones:** *"¿Cuál es el menú del comedor de la sede de Madrid?"*  
+   **Respuesta esperada:** indicar que no encuentra información sobre eso en los documentos.
 ## Si se prueba la aplicación en local:
 ![Archivo PDF de pruebas generado con IA](docs/PruebasNebulaTech.pdf)
 1. Dato exacto: "¿Cuál es el teléfono o extensión para reportar una pérdida de portátil y en cuánto tiempo hay que avisar?" (Debe responder: extensión 4099 y máximo 30 minutos).
