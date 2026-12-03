@@ -46,6 +46,13 @@ flowchart LR
     LLM --> ANS
 ```
 
+## 🧪 ¿Cómo probar la aplicación?
+
+1. **Abre la demo en Streamlit** desde el enlace superior.
+2. **Comprueba el control anti-alucinaciones:** hazle una pregunta sobre algo que no esté en la base de datos o en tus documentos para verificar que responde indicando que no dispone de esa información en el contexto recuperado.
+3. **Sube un PDF** desde la barra lateral (respetando los límites de tamaño y páginas) y espera a que se procese e indexe.
+4. **Haz preguntas sobre su contenido** en lenguaje natural y revisa cómo responde apoyándose en los fragmentos recuperados.
+
 
 ## 🛠️ Stack Tecnológico
 
