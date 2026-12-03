@@ -11,6 +11,7 @@ Vídeo interfaz del asistente RAG (18s)
 
 ![Vídeo interfaz del asistente RAG 18s](docs/Interfaz_rag.gif)
 
+## 🗺️ Flujo y Arquitectura del Pipeline RAG
 
 ```mermaid
 flowchart LR
