@@ -7,7 +7,7 @@ Aplicación web interactiva en **Streamlit** para cargar archivos PDF y realizar
 ## Vista previa
 ![Interfaz del asistente RAG en Streamlit](docs/Interfaz_Rag.png)
 
-- **Vídeo:** [Ver aplicación en vivo (18s)](docs/Interfaz_rag.mp4)
+- **Vídeo:** [Ver aplicación en vivo (18s)](docs/Interfaz_rag.gif)
 
 
 ```mermaid
