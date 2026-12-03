@@ -118,7 +118,7 @@ flowchart LR
 
 ### Pruebas en local o en la demo online
 
-Puedes probar la aplicación cargando cualquier PDF desde la barra lateral y haciendo preguntas sobre su contenido. Si quieres usar el documento de ejemplo (`docs/PruebasNebulaTech.pdf`), puedes [descargar o ver el PDF de pruebas aquí](docs/PruebasNebulaTech.pdf) y comprobar las respuestas frente a estos casos:
+Puedes probar la aplicación cargando cualquier PDF desde la barra lateral y haciendo preguntas sobre su contenido. Si quieres usar el documento de ejemplo (`docs/PruebasNebulaTech.pdf`), puedes [Descargar o ver el PDF de pruebas (PruebasNebulaTech.pdf)](docs/PruebasNebulaTech.pdf) y comprobar las respuestas frente a estos casos:
 
 1. **Dato exacto:** *"¿Cuál es el teléfono o extensión para reportar una pérdida de portátil y en cuánto tiempo hay que avisar?"*  
    **Respuesta esperada:** extensión 4099 y máximo 30 minutos.
