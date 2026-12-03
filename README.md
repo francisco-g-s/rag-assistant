@@ -7,6 +7,8 @@ Aplicación web interactiva en **Streamlit** para cargar archivos PDF y realizar
 ## Vista previa
 ![Interfaz del asistente RAG en Streamlit](docs/Interfaz_Rag.png)
 
+Vídeo interfaz del asistente RAG (18s)
+
 ![Vídeo interfaz del asistente RAG 18s](docs/Interfaz_rag.gif)
 
 
