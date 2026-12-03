@@ -55,6 +55,13 @@ flowchart LR
 4. **Haz preguntas sobre su contenido** en lenguaje natural y revisa cómo responde apoyándose en los fragmentos recuperados.
 
 
+## ⚠️ Observaciones y Avisos
+
+- **Plan gratuito y arranque en frío:** La aplicación está desplegada en el plan gratuito de Streamlit Community Cloud y conectada a servicios en planes gratuitos/limitados (**Supabase**, **Groq** y **Cohere**). Si lleva un tiempo inactiva, el primer acceso puede tardar unos segundos en despertar o mostrar algún error puntual de disponibilidad, red o cuota.
+- **Límites de uso y capacidad:** Por motivos de seguridad y control de recursos, aplican las restricciones indicadas en el flujo (tamaño y número de páginas del PDF, máximo de fragmentos indexados y longitud de consulta), además de posibles límites de peticiones por minuto de las APIs externas.
+- **Datos y privacidad:** Evita subir documentos con información confidencial, sensible o personal real, especialmente en la demo pública.
+
+
 ## 🛠️ Stack Tecnológico
 
 - **Lenguaje Principal:** Python
