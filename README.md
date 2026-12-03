@@ -2,7 +2,8 @@
 
 Aplicación web interactiva en **Streamlit** para cargar archivos PDF y realizar preguntas en lenguaje natural sobre su contenido mediante **RAG (Retrieval-Augmented Generation)** con **LangChain (LCEL)**, **Groq**, **Cohere Embeddings** y **Supabase (`pgvector`)**.
 
-> **Live Dashboard:** [Ver Demo en Streamlit](#) *(Añade aquí la URL pública de Streamlit Community Cloud una vez desplegado)*
+> **Live Dashboard:** [Ver Demo en Streamlit](https://rag-assistant-pdf.streamlit.app/)  
+> URL directa: `https://rag-assistant-pdf.streamlit.app/`
 
 ## Vista previa
 ![Interfaz del asistente RAG en Streamlit](docs/Interfaz_Rag.png)
