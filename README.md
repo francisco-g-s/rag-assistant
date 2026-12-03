@@ -96,7 +96,7 @@ flowchart LR
 1. **Clonar el repositorio:**
 
    ```bash
-   git clone [https://github.com/TU_USUARIO/rag-assistant.git](https://github.com/TU_USUARIO/rag-assistant.git)
+   git clone https://github.com/francisco-g-s/rag-assistant.git
    cd rag-assistant
    ```
 
