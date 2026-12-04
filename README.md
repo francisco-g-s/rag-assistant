@@ -131,7 +131,7 @@ flowchart LR
 
 ## 🧪 Guía de Pruebas
 
-### Pruebas en local o en la demo online (con `docs/PruebasNebulaTech.pdf`)
+### Pruebas en local o en la demo online
 
 Puedes probar la aplicación cargando cualquier PDF desde la barra lateral y haciendo preguntas sobre su contenido. Si quieres usar el documento de ejemplo (`docs/PruebasNebulaTech.pdf`), puedes [Descargar o ver el PDF de pruebas (PruebasNebulaTech.pdf)](docs/PruebasNebulaTech.pdf) y comprobar las respuestas frente a estos casos:
 
