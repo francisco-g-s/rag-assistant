@@ -151,6 +151,6 @@ Puedes descargar el documento de ejemplo desde [`docs/PruebasNebulaTech.pdf`](do
 2. **Cálculo / Síntesis:** "¿Cuánto dinero me dan si recomiendo a un ingeniero Senior de IA que pasa el periodo de prueba?" *(Esperado: 2.500 euros brutos tras superar los 6 meses).*
 3. **Regla específica:** "¿Puedo acumular mi dinero de formación para el año que viene si no lo gasto?" *(Esperado: no, si no se gasta antes del 15 de diciembre no se acumula).*
 4. **Prueba anti-alucinaciones:** "¿Cuál es el menú del comedor de la sede de Madrid?" *(Esperado: indicar que no encuentra esa información en los documentos).*
-Guarda ese texto en PDF, súbelo desde la barra lateral de tu aplicación Streamlit y cuéntame qué tal responde tu asistente a estas preguntas de prueba."""
 
-## Si se prueba online: Se puede probar cargando cualquier pdf y haciéndole preguntas sobre su contenido. 
+## Probar Online: 
+- Se puede probar cargando cualquier pdf y haciéndole preguntas sobre su contenido. 
