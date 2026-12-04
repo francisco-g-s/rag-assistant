@@ -50,9 +50,9 @@ flowchart LR
 ## 🧪 ¿Cómo probar la aplicación?
 
 1. **Abre la demo en Streamlit** desde el enlace superior.
-2. **Comprueba el control anti-alucinaciones:** hazle una pregunta sobre algo que no esté en la base de datos o en tus documentos para verificar que responde indicando que no dispone de esa información en el contexto recuperado.
-3. **Sube un PDF** desde la barra lateral (respetando los límites de tamaño y páginas) y espera a que se procese e indexe.
-4. **Haz preguntas sobre su contenido** en lenguaje natural y revisa cómo responde apoyándose en los fragmentos recuperados.
+2. **Sube un PDF** desde la barra lateral (respetando los límites de tamaño y páginas) para fragmentarlo, generar sus *embeddings* y almacenarlo en la base de datos vectorial.
+3. **Haz preguntas sobre el contenido del documento:** el asistente recuperará los fragmentos vectoriales más relevantes y responderá apoyándose en ellos.
+4. **Comprueba el comportamiento ante información ausente:** hazle una pregunta sobre algo que no aparezca en el documento cargado para verificar que indica que no puede responder o que no dispone de esa información en el contexto recuperado.
 
 
 ## ⚠️ Observaciones y Avisos
@@ -144,5 +144,3 @@ Puedes probar la aplicación cargando cualquier PDF desde la barra lateral y hac
 4. **Prueba anti-alucinaciones:** *"¿Cuál es el menú del comedor de la sede de Madrid?"*  
    **Respuesta esperada:** indicar que no encuentra información sobre eso en los documentos.
 
-## Probar Online: 
-- Se puede probar cargando cualquier pdf y haciéndole preguntas sobre su contenido. 
