@@ -131,7 +131,7 @@ flowchart LR
 
 ## 🧪 Guía de Pruebas
 
-### Pruebas en local o en la demo online
+### Pruebas en local o en la demo online (con `docs/PruebasNebulaTech.pdf`)
 
 Puedes probar la aplicación cargando cualquier PDF desde la barra lateral y haciendo preguntas sobre su contenido. Si quieres usar el documento de ejemplo (`docs/PruebasNebulaTech.pdf`), puedes [Descargar o ver el PDF de pruebas (PruebasNebulaTech.pdf)](docs/PruebasNebulaTech.pdf) y comprobar las respuestas frente a estos casos:
 
@@ -143,14 +143,6 @@ Puedes probar la aplicación cargando cualquier PDF desde la barra lateral y hac
    **Respuesta esperada:** no, si no se gasta antes del 15 de diciembre no se acumula.
 4. **Prueba anti-alucinaciones:** *"¿Cuál es el menú del comedor de la sede de Madrid?"*  
    **Respuesta esperada:** indicar que no encuentra información sobre eso en los documentos.
-   
-### Pruebas en local (con `docs/PruebasNebulaTech.pdf`)
-Puedes descargar el documento de ejemplo desde [`docs/PruebasNebulaTech.pdf`](docs/PruebasNebulaTech.pdf), cargarlo en la barra lateral de la app y comprobar estas preguntas:
-
-1. **Dato exacto:** "¿Cuál es el teléfono o extensión para reportar una pérdida de portátil y en cuánto tiempo hay que avisar?" *(Esperado: extensión 4099 y máximo 30 minutos).*
-2. **Cálculo / Síntesis:** "¿Cuánto dinero me dan si recomiendo a un ingeniero Senior de IA que pasa el periodo de prueba?" *(Esperado: 2.500 euros brutos tras superar los 6 meses).*
-3. **Regla específica:** "¿Puedo acumular mi dinero de formación para el año que viene si no lo gasto?" *(Esperado: no, si no se gasta antes del 15 de diciembre no se acumula).*
-4. **Prueba anti-alucinaciones:** "¿Cuál es el menú del comedor de la sede de Madrid?" *(Esperado: indicar que no encuentra esa información en los documentos).*
 
 ## Probar Online: 
 - Se puede probar cargando cualquier pdf y haciéndole preguntas sobre su contenido. 
