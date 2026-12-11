@@ -1,0 +1,9 @@
+streamlit
+langchain-community
+langchain-core
+langchain-groq
+langchain-text-splitters
+langchain-cohere
+supabase
+pypdf
+python-dotenv
